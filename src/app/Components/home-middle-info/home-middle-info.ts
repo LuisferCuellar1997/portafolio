@@ -58,6 +58,12 @@ import { Component } from '@angular/core';
         background-position: 300% 50%;
       }
     }
+
+    .plata:hover{
+      background-color: rgb(55, 65, 81);
+      border-color: rgb(55, 65, 81);
+      box-shadow: 0 0 8px rgba(168, 85, 247, 0.35);
+    }
   `,
 })
 export class HomeMiddleInfo {}

@@ -1,10 +1,10 @@
-<div class="grid grid-cols-1 lg:grid-cols-3 gap-4 align-middle p-2 sm:p-4 m-2 sm:m-4 w-[95%] mx-auto mt-0">
+<div class="grid grid-cols-1 lg:grid-cols-3 mt-0 gap-4 align-middle p-2 sm:p-4 w-[95%] mx-auto">
 
   <!-- RIGHT SIDE -->
-  <div class="right-side border-2 border-gray-700 rounded-md p-3 sm:p-4 col-span-1 lg:col-span-2 min-w-0">
+  <div class="right-side border-2 border-gray-700 rounded-md p-3 sm:p-4 col-span-1 lg:col-span-2 min-w-0 w-full mx-auto">
 
     <!-- SKILLS -->
-    <div class="skills_technologies px-2 sm:px-4">
+    <div id="skills" class="skills_technologies px-2 sm:px-4 scroll-mt-24">
       <div class="flex flex-col sm:flex-row sm:justify-between gap-1 sm:gap-0">
         <h2 class="text-md mb-1 sm:mb-4">
           <i class="fa-solid fa-circle fa-xs" style="color: rgb(129, 15, 172);"></i>
@@ -14,7 +14,8 @@
       </div>
 
       <div class="skills_list grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 xl:grid-cols-6 gap-2">
-        <div class="skill_item flex flex-col place-items-center px-3 sm:px-4 gap-1 py-2 border-[0.1px] border-gray-700 rounded-xl">
+        <div
+          class="skill_item flex flex-col place-items-center px-3 sm:px-4 gap-1 py-2 border-[0.1px] border-gray-700 rounded-xl">
           <div class="w-10">
             <img src="/assets/angular.webp" alt="Angular">
           </div>
@@ -22,7 +23,8 @@
           <p style="font-size: 10px;color: rgb(179, 62, 179)">Frontend</p>
         </div>
 
-        <div class="skill_item flex flex-col place-items-center px-3 sm:px-4 gap-1 py-2 border-[0.1px] border-gray-700 rounded-xl">
+        <div
+          class="skill_item flex flex-col place-items-center px-3 sm:px-4 gap-1 py-2 border-[0.1px] border-gray-700 rounded-xl">
           <div class="w-10">
             <img src="/assets/net.webp" alt=".Net">
           </div>
@@ -30,7 +32,8 @@
           <p class="text-xs" style="font-size: 10px;color: rgb(179, 62, 179)">Backend</p>
         </div>
 
-        <div class="skill_item flex flex-col place-items-center px-3 sm:px-4 gap-1 py-2 border-[0.1px] border-gray-700 rounded-xl">
+        <div
+          class="skill_item flex flex-col place-items-center px-3 sm:px-4 gap-1 py-2 border-[0.1px] border-gray-700 rounded-xl">
           <div class="w-8">
             <img src="/assets/java.webp" alt="Java">
           </div>
@@ -38,7 +41,8 @@
           <p class="text-xs font-light" style="font-size: 10px;color: rgb(179, 62, 179)">Backend</p>
         </div>
 
-        <div class="skill_item flex flex-col place-items-center px-3 sm:px-4 gap-1 py-2 border-[0.1px] border-gray-700 rounded-xl">
+        <div
+          class="skill_item flex flex-col place-items-center px-3 sm:px-4 gap-1 py-2 border-[0.1px] border-gray-700 rounded-xl">
           <div class="w-10">
             <img src="/assets/oracle.webp" alt="Oracle">
           </div>
@@ -46,7 +50,8 @@
           <p class="text-xs font-light" style="font-size: 10px;color: rgb(179, 62, 179)">Database</p>
         </div>
 
-        <div class="skill_item flex flex-col place-items-center px-3 sm:px-4 gap-1 py-2 border-[0.1px] border-gray-700 rounded-xl">
+        <div
+          class="skill_item flex flex-col place-items-center px-3 sm:px-4 gap-1 py-2 border-[0.1px] border-gray-700 rounded-xl">
           <div class="w-10">
             <img src="/assets/firebase.webp" alt="Firebase">
           </div>
@@ -54,7 +59,8 @@
           <p class="text-xs font-light" style="font-size: 10px;color: rgb(179, 62, 179)">Backends/Baas</p>
         </div>
 
-        <div class="skill_item flex flex-col place-items-center px-3 sm:px-4 gap-1 py-2 border-[0.1px] border-gray-700 rounded-xl">
+        <div
+          class="skill_item flex flex-col place-items-center px-3 sm:px-4 gap-1 py-2 border-[0.1px] border-gray-700 rounded-xl">
           <div class="w-10">
             <img src="/assets/azure.webp" alt="Azure">
           </div>
@@ -65,7 +71,7 @@
     </div>
 
     <!-- FEATURED PROJECTS -->
-    <div class="featured_projects px-2 sm:px-4 mt-6 min-w-0">
+    <div id="projects" class="featured_projects px-2 sm:px-4 mt-6 min-w-0">
       <div class="flex flex-col sm:flex-row sm:justify-between gap-1 sm:gap-0">
         <h2 class="text-md mb-1 sm:mb-4">
           <i class="fa-solid fa-circle fa-xs" style="color: rgb(129, 15, 172);"></i>
@@ -78,12 +84,8 @@
         <div class="flex flex-nowrap gap-2 pb-2">
 
           <!-- Proyecto 1 -->
-          <a
-            href="https://dianedstore.web.app/products"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="project-hover shrink-0 w-[85vw] sm:w-[320px] snap-start grid grid-rows-4 px-2 gap-1 py-2 border-[0.1px] border-gray-700 rounded-md"
-          >
+          <a href="https://dianedstore.web.app/products" target="_blank" rel="noopener noreferrer"
+            class="project-hover shrink-0 w-[85vw] sm:w-[320px] snap-start grid grid-rows-4 px-2 gap-1 py-2 border-[0.1px] border-gray-700 rounded-md">
             <div class="skill_item grid grid-cols-3 row-span-3">
               <div class="w-20 object-cover rounded col-span-1">
                 <img class="rounded-md" src="/assets/dianedStore.png" alt="Dianed Store">
@@ -112,12 +114,8 @@
           </a>
 
           <!-- Proyecto 2 -->
-          <a
-            href="https://dianedstore.web.app/products"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="project-hover shrink-0 w-[85vw] sm:w-[320px] snap-start grid grid-rows-4 px-2 gap-1 py-2 border-[0.1px] border-gray-700 rounded-md"
-          >
+          <a href="#" rel="noopener noreferrer"
+            class="project-hover shrink-0 w-[85vw] sm:w-[320px] snap-start grid grid-rows-4 px-2 gap-1 py-2 border-[0.1px] border-gray-700 rounded-md">
             <div class="skill_item grid grid-cols-3 row-span-3">
               <div class="w-20 object-cover rounded col-span-1">
                 <img class="rounded-md" src="/assets/dianedStore_dashboard.webp" alt="Dianed Store Dashboard">
@@ -146,12 +144,8 @@
           </a>
 
           <!-- Proyecto 3 -->
-          <a
-            href="https://dianedstore.web.app/products"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="project-hover shrink-0 w-[85vw] sm:w-[320px] snap-start grid grid-rows-4 px-2 gap-1 py-2 border-[0.1px] border-gray-700 rounded-md"
-          >
+          <a href="#" rel="noopener noreferrer"
+            class="project-hover shrink-0 w-[85vw] sm:w-[320px] snap-start grid grid-rows-4 px-2 gap-1 py-2 border-[0.1px] border-gray-700 rounded-md">
             <div class="skill_item grid grid-cols-3 row-span-3">
               <div class="w-20 object-cover rounded col-span-1">
                 <img class="rounded-md" src="/assets/kodland_app.webp" alt="Kodland API">
@@ -185,42 +179,70 @@
   </div>
 
   <!-- LEFT SIDE -->
-  <div class="left-side border-2 border-gray-700 rounded-md p-3 sm:p-4 col-span-1">
-    <h2 class="text-xl sm:text-2xl font-bold mb-4">Experiences</h2>
-
-    <div class="flex justify-start overflow-x-auto">
-      <ul class="timeline timeline-vertical">
-        <!-- Aquí puedes dejar tu timeline igual -->
-        <li>
-          <div class="timeline-start">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="h-5 w-5">
-              <path fill-rule="evenodd"
-                d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.857-9.809a.75.75 0 00-1.214-.882l-3.483 4.79-1.88-1.88a.75.75 0 10-1.06 1.061l2.5 2.5a.75.75 0 001.137-.089l4-5.5z"
-                clip-rule="evenodd" />
-            </svg>
-          </div>
-          <div class="timeline-end timeline-box">First Macintosh computer</div>
-          <hr />
-        </li>
-
-        <li>
-          <hr />
-          <div class="timeline-middle">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="h-5 w-5">
-              <path fill-rule="evenodd"
-                d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.857-9.809a.75.75 0 00-1.214-.882l-3.483 4.79-1.88-1.88a.75.75 0 10-1.06 1.061l2.5 2.5a.75.75 0 001.137-.089l4-5.5z"
-                clip-rule="evenodd" />
-            </svg>
-          </div>
-          <div class="timeline-end timeline-box">iMac</div>
-          <hr />
-        </li>
-      </ul>
+  <section id="experience" class="rounded-lg border border-gray-700 p-5 text-white">
+    <div class="mb-3 flex items-center gap-3 border-b border-gray-800 pb-4">
+      <span class="h-2 w-2 rounded-full bg-purple-500 shadow-[0_0_10px_rgba(168,85,247,0.9)]"></span>
+      <h2 class="text-md">Experience</h2>
     </div>
-  </div>
+
+    <div class="relative pl-8">
+      <div class="absolute left-2.75 top-2 h-[calc(100%-1rem)] w-px bg-gray-700"></div>
+
+      <div class="relative pb-2">
+        <div
+          class="absolute -left-7 top-1 h-4 w-4 rounded-full border border-purple-400 bg-purple-600 shadow-[0_0_14px_rgba(168,85,247,0.9)]">
+        </div>
+
+        <div class="flex flex-col gap-2 sm:flex-row sm:items-start sm:justify-between">
+          <div>
+            <h3 class="text-xs font-bold">Backend Developer</h3>
+            <p class="text-xs font-semibold text-purple-400">Inforcol S.A.</p>
+          </div>
+
+          <span class="text-[11px] text-gray-400">
+            May 2025 - Present
+          </span>
+        </div>
+
+        <p class="mt-3 max-w-xl text-[11px] leading-relaxed text-gray-400">
+          I developed new functionality for Mapfre insurance company Colombia, for the policy issuance module that
+          enabled the processing of more detailed
+          information about third parties involved in the policy using Oracle PL/SQL. I also optimized a massive
+          processing task by incorporating this new functionality, reducing issuance times and eliminating validation
+          errors.
+        </p>
+
+        <div class="mt-6 h-px w-full bg-gray-800"></div>
+      </div>
+
+      <div class="relative pb-2">
+        <div
+          class="absolute -left-7 top-1 h-4 w-4 rounded-full border border-purple-400 bg-purple-600 shadow-[0_0_14px_rgba(168,85,247,0.9)]">
+        </div>
+        <div class="flex flex-col gap-2 sm:flex-row sm:items-start sm:justify-between">
+          <div>
+            <h3 class="text-xs font-bold">Tutor</h3>
+            <p class="text-xs font-semibold text-purple-400">Kodland Latam</p>
+          </div>
+
+          <span class="text-[11px] text-gray-400">
+            2024 - 2025
+          </span>
+        </div>
+
+        <p class="mt-3 max-w-xl text-[11px] leading-relaxed text-gray-400">
+          I provided personalized tutoring to children interested in learning programming languages such as Python, Lua,
+          and C#, using clear language adapted to each student’s level of understanding.
+
+        </p>
+      </div>
+
+    </div>
+  </section>
 
   <!-- CONTACT SECTION -->
-  <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-6 right-side gap-2 border-2 border-gray-700 rounded-md p-3 sm:p-4 w-full col-span-1 lg:col-span-3 mt-2">
+  <div id="contact"
+    class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-6 right-side gap-2 border-2 border-gray-700 rounded-md p-3 sm:p-4 w-full col-span-1 lg:col-span-3 mt-2">
 
     <div class="col-span-1 sm:col-span-2 xl:col-span-2">
       <i class="fa-solid fa-circle fa-xs" style="color: rgb(129, 15, 172);"></i>
@@ -236,10 +258,8 @@
     </div>
 
     <!-- Email -->
-    <a
-      href="mailto:lfcuellar.dev@outlook.com"
-      class="col-span-1 grid grid-cols-[40px_1fr] items-center gap-3 rounded-md py-3 px-4 border-[0.5px] border-gray-700 min-w-0"
-    >
+    <a href="mailto:lfcuellar.dev@outlook.com"
+      class="plata col-span-1 grid grid-cols-[40px_1fr] items-center gap-3 rounded-md py-3 px-4 border-[0.5px] border-gray-700 min-w-0">
       <div class="icon grid place-items-center">
         <i class="fa-regular fa-envelope fa-2xl" style="color: rgb(129, 15, 172);"></i>
       </div>
@@ -253,12 +273,8 @@
     </a>
 
     <!-- Linkedin -->
-    <a
-      href="https://www.linkedin.com/in/luis-fernando-cuellar/"
-      target="_blank"
-      rel="noopener noreferrer"
-      class="col-span-1 grid grid-cols-[40px_1fr] items-center gap-3 rounded-md py-3 px-4 border-[0.5px] border-gray-700 min-w-0"
-    >
+    <a href="https://www.linkedin.com/in/luis-fernando-cuellar-dev-b84a55252/" target="_blank" rel="noopener noreferrer"
+      class="plata col-span-1 grid grid-cols-[40px_1fr] items-center gap-3 rounded-md py-3 px-4 border-[0.5px] border-gray-700 min-w-0">
       <div class="icon grid place-items-center">
         <i class="fa-brands fa-linkedin fa-2xl" style="color: rgb(36, 116, 168);"></i>
       </div>
@@ -272,12 +288,8 @@
     </a>
 
     <!-- Github -->
-    <a
-      href="https://www.github.com/lfcuellar"
-      target="_blank"
-      rel="noopener noreferrer"
-      class="col-span-1 grid grid-cols-[40px_1fr] items-center gap-3 rounded-md py-3 px-4 border-[0.5px] border-gray-700 min-w-0"
-    >
+    <a href="https://github.com/LuisferCuellar1997" target="_blank" rel="noopener noreferrer"
+      class="plata col-span-1 grid grid-cols-[40px_1fr] items-center gap-3 rounded-md py-3 px-4 border-[0.5px] border-gray-700 min-w-0">
       <div class="icon grid place-items-center">
         <i class="fa-brands fa-github fa-2xl" style="color: rgb(255, 255, 255);"></i>
       </div>
@@ -291,10 +303,8 @@
     </a>
 
     <!-- Send a message -->
-    <a
-      href="mailto:lfcuellar.dev@outlook.com"
-      class="bg-purple-800/10 hover:bg-purple-800/40 col-span-1 grid grid-cols-[40px_1fr] items-center gap-3 rounded-md py-3 px-4 border-[0.5px] border-gray-700 min-w-0"
-    >
+    <a href="mailto:lfcuellar.dev@outlook.com"
+      class="bg-purple-800/10 hover:bg-purple-800/40 col-span-1 grid grid-cols-[40px_1fr] items-center gap-3 rounded-md py-3 px-4 border-[0.5px] border-gray-700 min-w-0">
       <div class="icon grid place-items-center">
         <i class="fa-regular fa-paper-plane fa-2xl" style="color: rgb(129, 15, 172);"></i>
       </div>
